@@ -1,0 +1,13 @@
+# sync-server configuration
+ssh_key: "/etc/sync-ctl/ssh/id_ed25519"
+
+server:
+  port: 8443
+  host: "0.0.0.0"
+  pid_file: "/var/run/sync-server.pid"
+  watch_interval: 2
+
+# Paths to synchronize — add more with: sync-ctl add <path>
+sync_paths: []
+
+registry_file: "/etc/sync-ctl/registry.json"
